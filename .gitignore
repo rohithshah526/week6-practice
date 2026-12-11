@@ -1,0 +1,8 @@
+# Python files that should not be saved in the repository
+__pycache__/
+*.pyc
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store

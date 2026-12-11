@@ -1,0 +1,9 @@
+Week 6 GitHub practice for CET3016.
+
+What I learned:
+- Git is a version control system. GitHub is a website that stores Git repositories online.
+- A repository holds the files of a project and the history of every change.
+- A commit is one saved change with a message.
+- A branch is a separate copy of the code, so I can change things without touching main.
+- A pull request asks for my branch to be merged into main after it is checked.
+- An issue is used to report a bug or plan new work.
